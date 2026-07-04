@@ -4,6 +4,10 @@ const app = express();
 
 app.use(express.json());
 
+app.get("/", (req, res) => {
+    res.send("Webhook funcionando correctamente 🚀");
+});
+
 // Verificación del webhook (Meta)
 app.get("/webhook", (req, res) => {
     const VERIFY_TOKEN = "MiTokenSeguro123";
